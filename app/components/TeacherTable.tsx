@@ -20,7 +20,7 @@ const TeacherTable = ({ teachers }: TeacherTableProps) => {
   }, [teachers]);
 
   const filteredAndSortedTeachers = useMemo(() => {
-    let filtered = teachers.filter(teacher => {
+    const filtered = teachers.filter(teacher => {
       const matchesSearch = 
         teacher.programName.toLowerCase().includes(searchTerm.toLowerCase()) ||
         teacher.teacher.toLowerCase().includes(searchTerm.toLowerCase()) ||
